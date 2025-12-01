@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root{
+--bg: #0f0f1a;
+}
+
+
+html, body, #root { height: 100%; }
+body {
+@apply bg-[#0f0f1a] text-slate-200 font-sans;
+}
+
+
+/* small helpers to mimic the demo */
+.app-container { height: 100vh; }
+
+
+/* Sidebar styles */
+.sidebar {
+background: linear-gradient(180deg,#11121a 0%, #0f1220 100%);
+}
+
+
+.card-bg { background-color: rgba(27,30,44,0.95); }
+
+
+/* loader spinner */
+@keyframes spin { to { transform: rotate(360deg); } }
+.spinner { animation: spin 1s linear infinite; }
